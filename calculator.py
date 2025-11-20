@@ -1,4 +1,4 @@
-# https://github.com/TrungNGUY3N/lab11-TN.git
+# https://github.com/TrungNGUY3N/lab11-TN
 # Partner 1: Trung Nguyen
 # Partner 2: Trung Nguyen  # working solo, TA approved
 
